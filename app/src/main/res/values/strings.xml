@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Bengkalis Online Service</string>
+    <string name="menu_home">Beranda</string>
+    <string name="menu_user_services">Jasa Pengguna</string>
+    <string name="menu_account_setting">Pengaturan Akun</string>
+    <string name="menu_user_profile">Profil Pengguna</string>
+    <string name="menu_profile">Profil Pengguna</string>
+    <string name="menu_logout">Logout</string>
+    <string name="nav_header_title">Bengkalis Online Service</string>
+    <string name="nav_header_subtitle">admin@online.service</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="masuk">Masuk</string>
+    <string name="daftar">Daftar</string>
+    <string name="nama">Nama</string>
+    <string name="tanggal_lahir">Tanggal Lahir</string>
+    <string name="jenis_kelamin">Jenis Kelamin</string>
+    <string name="no_hp">Nomor HP</string>
+    <string name="alamat">Alamat</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="konfirmasi_password">Konfirmasi Password</string>
+    <string name="submit">Submit</string>
+    <string name="belum_punya_akun">Belum punya akun? Daftar disini</string>
+    <string name="sudah_punya_akun">Sudah punya akun? Masuk disini</string>
+    <!-- Modul 12 -->
+    <string name="ubah_profile">Ubah Profile</string>
+    <string name="hapus_akun">Hapus Akun</string>
+    <string name="tambah_jasa">Tambah Jasa</string>
+    <string name="ubah_jasa">Ubah Jasa</string>
+    <string name="nama_jasa">Nama Jasa</string>
+    <string name="deskripsi_singkat">Deskripsi Singkat</string>
+    <string name="uraian_deskripsi">Uraian Deskripsi</string>
+    <string name="harga">Harga</string>
+    <string name="gambar">Gambar</string>
+    <string name="hapus">Hapus</string>
+    <string name="ubah">Ubah</string>
+    <string name="cari">Cari</string>
+    <string name="pilih_gambar">Pilih sebuah gambar!</string>
+</resources>
