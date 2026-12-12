@@ -38,4 +38,9 @@
     <string name="ubah">Ubah</string>
     <string name="cari">Cari</string>
     <string name="pilih_gambar">Pilih sebuah gambar!</string>
+    <!-- form detail jasa -->
+    <string name="detail_jasa">Detail Jasa</string>
+    <string name="penyedia">Penyedia</string>
+    <string name="kontak">Kontak</string>
+    <string name="newrating">Rating</string>
 </resources>

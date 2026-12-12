@@ -62,6 +62,13 @@
             android:parentActivityName=".activities.MainActivity"
             android:theme="@style/Theme.OnlineService.NoActionBar" />
 
+        <activity
+            android:name=".activities.DetailJasaActivity"
+            android:exported="false"
+            android:label="@string/detail_jasa"
+            android:parentActivityName=".activities.MainActivity"
+            android:theme="@style/Theme.OnlineService.NoActionBar" />
+
     </application>
 
 </manifest>

@@ -19,5 +19,9 @@ data class Jasa(
     @SerializedName("rating")
     var rating: Double = 0.0,
     @SerializedName("gambar")
-    var gambar: String? = null
+    var gambar: String? = null,
+    @SerializedName("nama")
+    var namaPenyedia: String? = null,
+    @SerializedName("nomor_hp")
+    var nomorHP: String? = null
 ) : Serializable

@@ -38,10 +38,10 @@ class JasaAdapter : RecyclerView.Adapter<JasaAdapter.JasaViewHolder>() {
         holder.binding.tvHarga.text = "Rp. ${jasa.harga}"
 
         if (!jasa.gambar.isNullOrEmpty()) {
-            val url = Config.PROFILE_IMAGE_URL + jasa.gambar
+            val url = Config.IMAGE_URL + jasa.gambar
             Glide.with(holder.itemView.context)
                 .load(url)
-                .into(holder.binding.imgJasa)
+                .into(holder.binding.imageView)
         }
 
         holder.itemView.setOnClickListener {
